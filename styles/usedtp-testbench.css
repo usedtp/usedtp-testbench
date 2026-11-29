@@ -1,0 +1,11 @@
+#usedtp-testbench .window-content { overflow-y: auto; }
+.tbench h3 { margin: 8px 0 2px; }
+.tbench p { margin: 4px 0; }
+.tbench ul { list-style: none; margin: 0; padding: 0; }
+.tbench li { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin: 2px 0; }
+.tbench li button { flex: 0 0 auto; width: auto; }
+.tbench em { opacity: 0.7; font-size: 0.9em; }
+.tbench-row { display: flex; gap: 4px; margin-top: 4px; }
+.tbench-row button { flex: 1; }
+.tbench-ok { color: #2f9d5f; font-weight: bold; }
+.tbench-warn { color: #d0701a; font-weight: bold; }
