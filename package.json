@@ -1,0 +1,7 @@
+{
+  "name": "usedtp-testbench",
+  "private": true,
+  "type": "module",
+  "description": "Foundry VTT module. package.json exists only to run the tests; it is not shipped in the release zip.",
+  "scripts": { "test": "node --test tests/*.test.mjs" }
+}
